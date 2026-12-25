@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiger9223.github.io/fixed-cost-2027/sitemap.xml
+Sitemap: https://tiger9223.github.io/table-check-helper/sitemap.xml
+Sitemap: https://tiger9223.github.io/date-check-helper/sitemap.xml
